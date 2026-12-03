@@ -90,18 +90,18 @@ export const categories = [
 
 export const leaders = [
   {
-    name: 'Warren E. Buffett',
-    initials: 'WB',
-    role: 'Chairman',
+    name: 'Howard G. Buffett',
+    initials: 'HB',
+    role: 'Chairman of the Board',
     description:
-      'Longtime investor and chairman known for a disciplined, decentralized approach to building lasting businesses.',
+      'Chairs Berkshire Hathaway’s board, succeeding Warren Buffett after his death in December 2026.',
   },
   {
     name: 'Greg Abel',
     initials: 'GA',
     role: 'President and Chief Executive Officer',
     description:
-      'Leads Berkshire Hathaway and brings extensive operating experience from across the company’s energy businesses.',
+      'Became CEO in January 2026 after serving as Berkshire Hathaway’s vice chairman and leading its non-insurance operations.',
   },
   {
     name: 'Ajit Jain',
